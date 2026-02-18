@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "name": "Kawitan Putra Sejahtera",
+  "description": "Sistem Pengelolaan Operasional Terpadu untuk Manajemen Penagihan dan Penarikan Unit"
+}
